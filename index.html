@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payslip – Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-bg">
+  <main class="login-wrap">
+    <section class="login-card">
+      <div class="login-illustration" aria-hidden="true">
+        <!-- Simple inline illustration to mimic the round artwork -->
+        <div class="circle">
+          <div class="phone">
+            <div class="avatar"></div>
+            <div class="lines"></div>
+            <div class="lock" title="secure"></div>
+          </div>
+        </div>
+      </div>
+
+      <form class="form" id="loginForm" autocomplete="off">
+        <h1 class="title">Login</h1>
+
+        <label class="input">
+          <span class="icon">✉️</span>
+          <input type="text" id="loginName" placeholder="Enter your Name" required />
+        </label>
+
+        <label class="input">
+          <span class="icon">🔒</span>
+          <input type="password" id="loginPass" placeholder="Password" required />
+          <button class="peek" type="button" aria-label="Show password">👁️</button>
+        </label>
+
+        <div class="row-between tiny">
+          <a class="muted" href="#" onclick="alert('Ask admin to reset.');return false;">Forgot Password?</a>
+        </div>
+
+        <button class="btn primary block" type="submit">Login</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

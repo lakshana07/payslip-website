@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payslip – Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app">
+  <aside class="sidebar">
+    <div class="logo">💼</div>
+    <nav>
+      <a href="dashboard.html">Overview</a>
+      <a href="payroll.html">Payroll</a>
+      <a class="active" href="payslip.html">Payslip</a>
+    </nav>
+  </aside>
+
+  <div class="content">
+    <header class="topbar">
+      <h2>Payslip Details</h2>
+    </header>
+
+    <section class="panel soft payslip">
+      <div class="info-rows">
+        <div><b>Employee Name</b> : <span id="psName">Deepika</span></div>
+        <div><b>Date</b> : <span id="psDate">05/04/2025</span></div>
+        <div><b>Employee I’D</b> : <span id="psId">103</span></div>
+        <div><b>Month</b> : <span id="psMonth">April</span></div>
+        <div><b>Role</b> : <span id="psRole">Team Lead</span></div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="sheet">
+          <thead>
+            <tr>
+              <th colspan="2">Employee Details</th>
+              <th colspan="2">Earnings</th>
+              <th>Additions</th>
+              <th>Deductions</th>
+            </tr>
+            <tr>
+              <th>Employee I’d</th>
+              <th>Employee Name</th>
+              <th>Basic salary</th>
+              <th>Total Salary</th>
+              <th>Amount</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody id="psBody">
+            <tr>
+              <td id="rowId">0101</td>
+              <td id="rowName">Deepika</td>
+              <td id="rowBasic">14,500</td>
+              <td id="rowTotal">14,500</td>
+              <td id="rowAdd">1,000</td>
+              <td id="rowDed">500</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="total-line"><b>Total Earnings:</b> <span id="grandTotal">₹ 15,000</span></div>
+
+      <div class="actions">
+        <button class="btn primary" id="savePayslip">Save</button>
+        <button class="btn dark" onclick="window.print()">Download</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

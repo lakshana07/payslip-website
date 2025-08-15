@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payslip – Payroll</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app">
+  <aside class="sidebar">
+    <div class="logo">💼</div>
+    <nav>
+      <a href="dashboard.html">Overview</a>
+      <a class="active" href="payroll.html">Payroll</a>
+      <a href="payslip.html">Payslip</a>
+    </nav>
+  </aside>
+
+  <div class="content">
+    <header class="topbar">
+      <h2>Payroll Details</h2>
+      <div class="row-gap">
+        <button class="btn dark">This Month 📅</button>
+        <button class="btn primary" onclick="window.print()">Download</button>
+      </div>
+    </header>
+
+    <section class="panel soft">
+      <form class="grid-3 form" id="payrollForm">
+        <label class="input">
+          <span>Employee Name</span>
+          <input name="empName" required />
+        </label>
+
+        <label class="input">
+          <span>Employee Role</span>
+          <input name="empRole" required />
+        </label>
+
+        <label class="input">
+          <span>Employee I’d</span>
+          <input name="empId" required />
+        </label>
+
+        <label class="input">
+          <span>Date</span>
+          <input type="date" name="date" required />
+        </label>
+
+        <label class="input">
+          <span>Basic Salary</span>
+          <input type="number" name="basic" min="0" step="1" required />
+        </label>
+
+        <label class="input">
+          <span>Total Salary</span>
+          <input type="number" name="total" min="0" step="1" required />
+        </label>
+
+        <label class="input">
+          <span>No of Working Days</span>
+          <input type="number" name="working" min="0" step="1" />
+        </label>
+
+        <label class="input">
+          <span>Total Present Days</span>
+          <input type="number" name="present" min="0" step="1" />
+        </label>
+
+        <label class="input">
+          <span>Total Leave Days</span>
+          <input type="number" name="leave" min="0" step="1" />
+        </label>
+
+        <label class="input">
+          <span>Additions</span>
+          <input type="number" name="additions" min="0" step="1" value="0" />
+        </label>
+
+        <label class="input">
+          <span>Deductions</span>
+          <input type="number" name="deductions" min="0" step="1" value="0" />
+        </label>
+      </form>
+
+      <div class="actions">
+        <button class="btn primary" form="payrollForm" id="submitPayroll">Submit Payroll</button>
+        <a class="btn dark" href="dashboard.html">Cancel</a>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

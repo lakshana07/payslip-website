@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payslip – Overview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app">
+  <aside class="sidebar">
+    <div class="logo">💼</div>
+    <nav>
+      <a class="active" href="dashboard.html">Overview</a>
+      <a href="payroll.html">Payroll</a>
+      <a href="payslip.html">Payslip</a>
+    </nav>
+  </aside>
+
+  <div class="content">
+    <!-- Updated topbar -->
+    <header class="topbar soft">
+      <div class="topbar-left">
+        <div id="greeting" class="greeting-text">Good Morning</div>
+        <div class="search">
+          <input type="search" placeholder="Search" />
+          <button aria-label="search">🔍</button>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button class="icon-btn" title="Notifications">🔔</button>
+        <div class="avatar-sm" title="Profile"></div>
+      </div>
+    </header>
+
+    <!-- Stats cards -->
+    <section class="cards">
+      <article class="stat">
+        <div class="stat-icon">👥</div>
+        <div class="stat-label">Total Employees</div>
+        <div class="stat-value" id="statEmployees">48</div>
+      </article>
+      <article class="stat">
+        <div class="stat-icon">🏖️</div>
+        <div class="stat-label">Number Of Leave</div>
+        <div class="stat-value">06</div>
+      </article>
+      <article class="stat">
+        <div class="stat-icon">➕</div>
+        <div class="stat-label">New Employees</div>
+        <div class="stat-value">03</div>
+      </article>
+      <article class="stat">
+        <div class="stat-icon">📅</div>
+        <div class="stat-label">Holidays this Year</div>
+        <div class="stat-value">17</div>
+      </article>
+    </section>
+
+    <!-- Calendar and Meetings -->
+    <section class="grid-2">
+      <div class="panel soft">
+        <h3>Calendar</h3>
+        <div class="calendar">
+          <div class="cal-head">
+            <button class="icon-btn" data-shift="-1">◀</button>
+            <div id="calTitle">May 2025</div>
+            <button class="icon-btn" data-shift="1">▶</button>
+          </div>
+          <div class="cal-days">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="cal-grid" id="calGrid"></div>
+        </div>
+      </div>
+
+      <div class="panel soft">
+        <div class="row-between">
+          <h3>Upcoming Meetings</h3>
+          <a class="muted" href="#">View All</a>
+        </div>
+        <ul class="meet-list">
+          <li><b>Client Meeting - 10.00 AM</b><span>Wed · May 17</span></li>
+          <li><b>Team Meeting - 11.00 AM</b><span>Wed · May 17</span></li>
+          <li><b>HR Interview - 2.00 PM</b><span>Mon · May 17</span></li>
+          <li><b>Client Meeting - 4.00 PM</b><span>Mon · May 17</span></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+    
